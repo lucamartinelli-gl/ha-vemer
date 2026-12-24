@@ -1,0 +1,24 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "description": "Usa le credenziali dell'app Vemer.",
+        "data": { "username": "Email", "password": "Password" }
+      },
+      "reauth_confirm": {
+        "title": "Accedi di nuovo a Vemer",
+        "description": "Inserisci la password attuale di {username}.",
+        "data": { "password": "Password" }
+      }
+    },
+    "error": {
+      "invalid_auth": "Email o password non valide",
+      "cannot_connect": "Server Vemer non raggiungibile"
+    },
+    "abort": {
+      "already_configured": "Account già configurato",
+      "reauth_successful": "Password aggiornata",
+      "unique_id_mismatch": "Le credenziali appartengono a un altro account"
+    }
+  }
+}

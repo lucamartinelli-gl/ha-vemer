@@ -1,0 +1,12 @@
+{
+  "domain": "vemer",
+  "name": "Vemer",
+  "codeowners": ["@lucamartinelli-gl"],
+  "config_flow": true,
+  "documentation": "https://github.com/lucamartinelli-gl/ha-vemer",
+  "integration_type": "hub",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/lucamartinelli-gl/ha-vemer/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}

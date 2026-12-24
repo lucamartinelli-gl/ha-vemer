@@ -1,0 +1,24 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "description": "Use your Vemer app credentials.",
+        "data": { "username": "Email", "password": "Password" }
+      },
+      "reauth_confirm": {
+        "title": "Sign in to Vemer again",
+        "description": "Enter the current password for {username}.",
+        "data": { "password": "Password" }
+      }
+    },
+    "error": {
+      "invalid_auth": "Invalid email or password",
+      "cannot_connect": "Cannot reach the Vemer server"
+    },
+    "abort": {
+      "already_configured": "Account already configured",
+      "reauth_successful": "Password updated",
+      "unique_id_mismatch": "These credentials belong to a different account"
+    }
+  }
+}
